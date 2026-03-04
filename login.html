@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba') no-repeat center/cover;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.box{
+    background:rgba(0,0,0,0.8);
+    padding:40px;
+    color:white;
+    text-align:center;
+    border-radius:10px;
+    width:300px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:crimson;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    margin-top:15px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button onclick="goHome()">Login</button>
+    <a href="home.html">Back to Home</a>
+</div>
+
+<script>
+function goHome(){
+    window.location.href="home.html";
+}
+</script>
+
+</body>
+</html>

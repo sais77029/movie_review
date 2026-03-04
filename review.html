@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Review Rating</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background:url("https://images.unsplash.com/photo-1626814026160-2237a95fc5a0") no-repeat center/cover;
+    text-align: center;
+    transition: background 0.5s ease-in-out;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Navigation Bar */
+nav {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    background: rgba(0,0,0,0.6);
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: crimson;
+}
+
+/* Center Title */
+.main-title {
+    margin-top: 15%;
+    font-size: 50px;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px black;
+}
+
+/* Movie Input Section */
+.container {
+    margin-top: 30px;
+    background: rgba(0,0,0,0.7);
+    display: inline-block;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input, select, textarea, button {
+    padding: 10px;
+    margin: 10px;
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background: crimson;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkred;
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#">Home</a>
+    <a href="#" onclick="showLogin()">Login</a>
+    <a href="#" onclick="showSignup()">Sign Up</a>
+</nav>
+
+<!-- Title -->
+<div class="main-title">
+    Movie Review Rating
+</div>
+
+<!-- Movie Review Section -->
+<div class="container">
+    <h2>Add Movie Review</h2>
+    <select id="rating">
+        <option value="">Select Rating</option>
+        <option>⭐ 1</option>
+        <option>⭐⭐ 2</option>
+        <option>⭐⭐⭐ 3</option>
+        <option>⭐⭐⭐⭐ 4</option>
+        <option>⭐⭐⭐⭐⭐ 5</option>
+    </select>
+    <textarea id="review" placeholder="Write your review"></textarea>
+    <button onclick="submitReview()">Submit</button>
+</div>
+
+<script>
+function submitReview() {
+    const title = document.getElementById("movieTitle").value.toLowerCase();
+
+    if(title.includes("avenger")) {
+        document.body.style.backgroundImage = "url('https://images.unsplash.com/photo-1608889825271-9696287f6b37')";
+    } 
+    else if(title.includes("batman")) {
+        document.body.style.backgroundImage = "url('https://images.unsplash.com/photo-1605647540924-852290f3a0a6')";
+    }
+    else if(title.includes("spider")) {
+        document.body.style.backgroundImage = "url('https://images.unsplash.com/photo-1626814026160-2237a95fc5a0')";
+    }
+    else {
+        document.body.style.backgroundImage = "url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4')";
+    }
+}
+
+function showLogin() {
+    alert("Login Page (Frontend Demo Only)");
+}
+
+function showSignup() {
+    alert("Sign Up Page (Frontend Demo Only)");
+}
+</script>
+
+</body>
+</html>
